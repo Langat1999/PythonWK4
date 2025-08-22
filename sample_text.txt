@@ -1,0 +1,11 @@
+Hello World! This is a sample text file.
+Python is a wonderful programming language.
+It's great for beginners and experts alike.
+File processing is an essential skill.
+Learning Python is fun and rewarding.
+This file will be processed by our program.
+Each line will be numbered and converted to uppercase.
+The program demonstrates file operations.
+Python file operations are straightforward.
+With proper error handling, programs are reliable.
+End of sample content.

@@ -1,0 +1,4 @@
+# File Processor - Requirements
+# No external dependencies required
+# Python 3.6+ standard library only
+# Built-in modules used: os, sys (implicitly)
